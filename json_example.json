@@ -1,0 +1,7 @@
+{
+    "name": "Peter",
+    "surname": "Petrov",
+    "age": 50,
+    "is_employee": true,
+    "target": ["study python", "make autotest", "create apps"]
+}
